@@ -17,6 +17,8 @@
 <meta property="og:image" content="https://shubham-raj-portfolio-swart.vercel.app/og-image.png">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
+<meta property="og:image:type" content="image/png">
+<meta property="og:image:alt" content="Shubham Raj, Embedded Systems and IoT Engineer">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="Shubham Raj | Embedded Systems &amp; IoT Engineer">
 <meta name="twitter:description" content="Shubham Raj, Electronics and Communication Engineer focused on embedded systems, IoT and hardware prototyping. Projects: EcoBin smart waste system, Splitmaker, fingerprint voting system.">
@@ -425,7 +427,7 @@ $('#aq').onclick=e=>{if(e.target.tagName==='BUTTON')ask(e.target.textContent)};
 $('#ab').onclick=()=>{ap.hidden=!ap.hidden;$('#ab').setAttribute('aria-expanded',String(!ap.hidden));if(!ap.hidden){if(!am.children.length)msg('Hi! Ask about Shubham’s work, or pick a topic. I will take you to the right section.');$('#ai').focus()}};
 $('#af').onsubmit=e=>{e.preventDefault();const v=$('#ai').value.trim();$('#ai').value='';if(v)ask(v)};
 /* contact */
-const FORM_ENDPOINT='';
+const FORM_ENDPOINT='https://formspree.io/f/xdegqllk';
 $('#cf').onsubmit=async e=>{e.preventDefault();const n=$('#cn').value,m=$('#ce').value,t=$('#cm').value,st=$('#cs'),bt=e.target.querySelector('button[type=submit]');
 const mail=()=>{location.href='mailto:shubhamraj1379@gmail.com?subject='+encodeURIComponent('Portfolio message from '+n)+'&body='+encodeURIComponent(t+'\n\nFrom: '+n+' <'+m+'>');st.style.color='var(--ok)';st.textContent='Your email app will open to send the message.'};
 if(!FORM_ENDPOINT)return mail();
